@@ -32,3 +32,9 @@ A console-based flight reservation and seating management system developed in C+
 
 ```powershell
 g++ -g main.cpp Menu.cpp Driver.cpp ArraySystem.cpp LinkedListSystem.cpp performance.cpp -o FlightReservationSystem.exe
+```
+
+## How to Run
+
+```powershell
+.\FlightReservationSystem.exe
